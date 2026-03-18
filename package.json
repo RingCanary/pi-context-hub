@@ -1,0 +1,44 @@
+{
+  "name": "@ringcanary/pi-context-hub",
+  "version": "0.1.0",
+  "description": "Pi package that integrates Andrew Ng's Context Hub (chub) as a native pi tool, command, and skill.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-coding-agent",
+    "context-hub",
+    "chub",
+    "agent-skills"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RingCanary/pi-context-hub.git"
+  },
+  "homepage": "https://github.com/RingCanary/pi-context-hub",
+  "bugs": {
+    "url": "https://github.com/RingCanary/pi-context-hub/issues"
+  },
+  "files": [
+    "extensions",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@sinclair/typebox": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  }
+}
