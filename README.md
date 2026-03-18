@@ -82,4 +82,5 @@ pi --no-session -e ./extensions/context-hub.ts -p \
 
 - `feedback` should only be sent after the user agrees.
 - If the `context_hub` tool is not available, the bundled skill falls back to `bash` with the `chub` CLI.
+- Core pi packages are declared as optional peer dependencies so git installs do not pull a large local dependency tree into the package clone.
 - This package is intentionally minimal and follows pi's extension/package model.
